@@ -1,0 +1,10 @@
+# Virtual Environment
+.venv_sentiment/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Trained models/data (optional, but good practice)
+*.pkl
+*.h5
